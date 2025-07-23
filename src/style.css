@@ -1,0 +1,40 @@
+* {
+    background-color: pink;
+}
+
+.main-card {
+    border: 2px solid black;
+    color: black;
+    border-radius: 10px;
+}
+
+.top-card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.text-card {
+    background: transparent;
+    font-size: 22px;
+    text-align: left;
+    border-radius: 10px;
+}
+ .img-card {
+  width: 90px;      
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+
+.bottom-card {  
+    background-color: transparent;
+    font-size: 22px;
+    border-top: 3px dotted black;
+}
+.bottom-card ol{
+    text-align: left;
+}
